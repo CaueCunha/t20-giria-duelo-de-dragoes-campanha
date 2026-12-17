@@ -2,7 +2,7 @@
   "id": "duelo-de-dragoes",
   "title": "T20 Giria - Duelo de Dragões (Campanha)",
   "description": "Importa cada revista de Duelo de Dragões (Revista Tormenta20 #1–20) para o mundo: ameaças, parceiros, tabelas, macros, diários e handouts, com as automações da campanha.",
-  "version": "0.21.7",
+  "version": "0.21.8",
   "authors": [
     {
       "name": "Cauê"
@@ -133,6 +133,17 @@
       "label": "R03 · Macros",
       "path": "packs/r03-macros",
       "type": "Macro",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "r03-cenas",
+      "label": "R03 · Cenas",
+      "path": "packs/r03-cenas",
+      "type": "Scene",
+      "system": "tormenta20",
       "ownership": {
         "PLAYER": "NONE",
         "ASSISTANT": "OWNER"
@@ -634,7 +645,8 @@
                 "r03-ameacas",
                 "r03-itens",
                 "r03-diarios",
-                "r03-macros"
+                "r03-macros",
+                "r03-cenas"
               ]
             },
             {
