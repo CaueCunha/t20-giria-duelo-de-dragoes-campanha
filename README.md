@@ -2,7 +2,7 @@
 
 Módulo de Foundry VTT para a campanha Duelo de Dragões (Tormenta20).
 
-Leva cada revista da campanha para o Foundry com um clique: fichas com tokens, parceiros, tabelas, macros, diários (plano do mestre, cartas e handouts). **Cenas e mapas não vêm no módulo**: você sobe cada mapa à mão para preparar a cena do seu jeito. As automações da campanha ficam ligadas enquanto o módulo estiver ativo.
+Leva cada revista da campanha para o Foundry com um clique: fichas com tokens, parceiros, tabelas, macros, diários (plano do mestre, cartas e handouts). **Cenas:** a maioria dos mapas você sobe à mão. Desde a 0.21.8, algumas revistas trazem cenas prontas no compêndio **Cenas** (imagem e grid, sem paredes nem tokens). A primeira é a revista 3, com o campo de guerra de bolas de neve e o encontro com os xamãs. Ao reimportar, uma cena que já está no mundo nunca é apagada: só a imagem e o grid são atualizados. As automações da campanha ficam ligadas enquanto o módulo estiver ativo.
 
 Feito para **Foundry v14 + sistema Tormenta20 1.6.x** (declara compatibilidade a partir da v13, mas só foi pensado para a v14). Nada foi rodado num Foundry real ainda; a lógica do importador foi testada fora do Foundry, com o Foundry simulado.
 
