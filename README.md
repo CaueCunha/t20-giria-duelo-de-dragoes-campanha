@@ -22,6 +22,10 @@ Cada melhoria publicada sobe a versão; na lista de módulos aparece **Atualizar
 
 Tudo vai para pastas iguais às dos compêndios (só a pasta raiz no mundo continua com o nome curto "Duelo de Dragões", para não bagunçar mundos já importados), em Atores, Itens, Tabelas, Macros e Diários: "Duelo de Dragões / Patamar N / Revista NN" (ex.: "Duelo de Dragões / Patamar 1 · Iniciante (revistas 1 a 4) / Revista 02 · Uma Chama na Escarcha"). As macros que servem para a campanha toda (DdD · Teste estendido, DdD · Frio e o atalho do importador) ficam em "Duelo de Dragões / Ferramentas gerais".
 
+## Lojas da Caravana como negociador (desde 0.21.10)
+
+A macro **DdD · Lojas da caravana** (Ferramentas gerais) agora monta as lojas de Orendir, Nicanor e Zaldrin no estilo **Vendedor** do T20 Hayd Loja 2.0 (precisa da versão 2.0 ou mais nova). Ponha o token "(loja)" de cada um na Scene do acampamento: os jogadores negociam com dois cliques nele, numa janela de troca com barganha. Cada item já vem com a coluna **Repõe** preenchida (Nicanor 5, Zaldrin 2), então o botão **Repor estoque** da ficha da loja faz o reabastecimento diário. Nicanor e Zaldrin cobram 1/3 por um preço próprio em cada item, com o ajuste da loja em 0%, para a barganha valer sobre o 1/3. Barganha: Orendir ND 1/2, Nicanor e Zaldrin ND 2 com +5. Lojas criadas antes passam para Vendedor na próxima vez que a macro rodar.
+
 ## Compêndios numa pasta só (desde 0.21.4)
 
 Desde a 0.21.5 o módulo se chama **T20 Giria - Duelo de Dragões (Campanha)** na lista de módulos, e a pasta dos compêndios também. Em mundos que já tinham a pasta com o nome antigo ("Giria T20 - …"), ela é renomeada ao abrir o mundo, com tudo o que estava dentro.
