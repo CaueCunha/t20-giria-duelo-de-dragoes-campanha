@@ -22,9 +22,14 @@ Cada melhoria publicada sobe a versão; na lista de módulos aparece **Atualizar
 
 Tudo vai para pastas iguais às dos compêndios (só a pasta raiz no mundo continua com o nome curto "Duelo de Dragões", para não bagunçar mundos já importados), em Atores, Itens, Tabelas, Macros e Diários: "Duelo de Dragões / Patamar N / Revista NN" (ex.: "Duelo de Dragões / Patamar 1 · Iniciante (revistas 1 a 4) / Revista 02 · Uma Chama na Escarcha"). As macros que servem para a campanha toda (DdD · Teste estendido, DdD · Frio e o atalho do importador) ficam em "Duelo de Dragões / Ferramentas gerais".
 
-## Lojas da Caravana como negociador (desde 0.21.10)
+## Lojas da Caravana como negociador (desde 0.21.11)
 
-A macro **DdD · Lojas da caravana** (Ferramentas gerais) agora monta as lojas de Orendir, Nicanor e Zaldrin no estilo **Vendedor** do T20 Hayd Loja 2.0 (precisa da versão 2.0 ou mais nova). Ponha o token "(loja)" de cada um na Scene do acampamento: os jogadores negociam com dois cliques nele, numa janela de troca com barganha. Cada item já vem com a coluna **Repõe** preenchida (Nicanor 5, Zaldrin 2), então o botão **Repor estoque** da ficha da loja faz o reabastecimento diário. Nicanor e Zaldrin cobram 1/3 por um preço próprio em cada item, com o ajuste da loja em 0%, para a barganha valer sobre o 1/3. Barganha: Orendir ND 1/2, Nicanor e Zaldrin ND 2 com +5. Lojas criadas antes passam para Vendedor na próxima vez que a macro rodar.
+Precisa do T20 Hayd Loja 2.0 ou mais novo e do Giria T20 ativos. Ao abrir o mundo, o módulo cria sozinho, uma vez, as lojas de **Orendir, Nicanor e Zaldrin** na pasta **Caravana Cristalina** da aba Actors, como **Vendedores** do T20 Hayd Loja (o negociador). Ponha o token "(loja)" de cada um na Scene do acampamento: os jogadores negociam com dois cliques nele, numa janela de troca com barganha.
+
+- **Lojas que você já tinha** (criadas pela macro antes da 0.21.10) viram Vendedor **com o mesmo estoque e o mesmo caixa**. Cada item só ganha a coluna **Repõe** e, no Nicanor e no Zaldrin, o preço próprio de 1/3. O que já tinha esgotado volta à prateleira com 0 peças.
+- **Repor estoque** (botão na ficha da loja) faz o reabastecimento diário: Nicanor 5 de cada prato, Zaldrin 2 de cada item, Orendir as quantidades da lista.
+- Nicanor e Zaldrin cobram 1/3 por um preço próprio em cada item, com o ajuste da loja em 0%, para a barganha valer sobre o 1/3. Barganha: Orendir ND 1/2, Nicanor e Zaldrin ND 2 com +5.
+- A macro **DdD · Lojas da caravana** (Ferramentas gerais) cria as fichas de parceiro da caravana e recria ou reabastece uma loja, só se você marcar.
 
 ## Compêndios numa pasta só (desde 0.21.4)
 
